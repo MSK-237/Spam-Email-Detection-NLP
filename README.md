@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Spam Email Detection with NLP
 
 ## Project Overview
@@ -107,3 +108,4 @@ Spam-Email-Detection-NLP
 ## Conclusion
 
 In this project, spam email detection was successfully implemented using NLP preprocessing techniques and Logistic Regression. Text vectorization methods such as CountVectorizer and TF-IDF were evaluated, and the final model achieved approximately 98% accuracy. The project was deployed using Streamlit and Hugging Face Spaces, enabling real-time spam prediction through a user-friendly interface.
+=======
