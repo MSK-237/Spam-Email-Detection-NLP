@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Spam Email Detection with NLP
 
 ## Project Overview
@@ -87,12 +86,15 @@ Features:
 ```text
 Spam-Email-Detection-NLP
 │
-├── app.py
-├── spam_model.pkl
-├── count_vectorizer.pkl
-├── requirements.txt
+├── src
+│   ├── app.py
+│   ├── spam_model.pkl
+│   └── count_vectorizer.pkl
+│
 ├── Spam Emails.ipynb
-└── README.md
+├── requirements.txt
+├── README.md
+└── LICENSE
 ```
 
 ## Libraries Used
@@ -105,7 +107,9 @@ Spam-Email-Detection-NLP
 - Seaborn
 - NeatText
 
+
 ## Conclusion
 
 In this project, spam email detection was successfully implemented using NLP preprocessing techniques and Logistic Regression. Text vectorization methods such as CountVectorizer and TF-IDF were evaluated, and the final model achieved approximately 98% accuracy. The project was deployed using Streamlit and Hugging Face Spaces, enabling real-time spam prediction through a user-friendly interface.
-=======
+
+
